@@ -1,6 +1,5 @@
 # Java 
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="50" height="50"/>
-
+<img src="https://media.giphy.com/media/hO8uTzEOefFh3Yv5gm/giphy.gif" width="50">
 ## Lista de temas
 
 | **Semana**| **Clases** | **Fecha**  |  **Temática** |
@@ -20,7 +19,7 @@
 
 
 # Python
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="50" height="50"/> </a>
+<img src="https://i.giphy.com/media/LMt9638dO8dftAjtco/200.webp"   width="50">
 
 ## Lista de temas
 
@@ -41,8 +40,7 @@
 
 
 # JavaScript
-</a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="50" height="50"/></a>
-
+<img src="https://media3.giphy.com/media/ln7z2eWriiQAllfVcn/200w.webp" width="50">
 
 ## Lista de temas
 
@@ -63,8 +61,8 @@
 
 
 # Node.js
-<a href="https://nodejs.org/es" target="_blank"><img height="50" alt="nodejs" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></a>
 
+<img src="https://media3.giphy.com/media/kdFc8fubgS31b8DsVu/giphy.webp" width="50">
 ## Lista de temas
 
 | **Semana**| **Clases** | **Fecha**  |  **Temática** |
